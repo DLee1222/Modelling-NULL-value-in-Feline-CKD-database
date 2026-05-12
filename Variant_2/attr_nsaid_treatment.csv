@@ -1,0 +1,512 @@
+ID,NSAID treatment
+3,Repeated one off treatment
+4,Long term treatment
+5,One-off treatment
+7,One-off treatment
+8,Repeated one off treatment
+12,One-off treatment
+13,One-off treatment
+15,One-off treatment
+18,One-off treatment
+19,One-off treatment
+20,One-off treatment
+23,One-off treatment
+24,One-off treatment
+26,One-off treatment
+27,Long term treatment
+28,One-off treatment
+31,One-off treatment
+32,Long term treatment
+33,One-off treatment
+34,One-off treatment
+35,One-off treatment
+38,One-off treatment
+39,Repeated one off treatment
+40,One-off treatment
+41,One-off treatment
+43,Long term treatment
+46,One-off treatment
+47,Repeated one off treatment
+48,One-off treatment
+52,Repeated one off treatment
+53,One-off treatment
+55,Repeated one off treatment
+61,One-off treatment
+64,One-off treatment
+65,One-off treatment
+68,One-off treatment
+69,Repeated one off treatment
+73,Repeated one off treatment
+75,Repeated one off treatment
+77,One-off treatment
+78,Long term treatment
+79,One-off treatment
+82,One-off treatment
+85,One-off treatment
+86,One-off treatment
+87,One-off treatment
+88,Repeated one off treatment
+89,One-off treatment
+91,One-off treatment
+92,One-off treatment
+93,Long term treatment
+95,Long term treatment
+96,Repeated one off treatment
+97,One-off treatment
+99,Repeated one off treatment
+100,One-off treatment
+103,Long term treatment
+106,One-off treatment
+108,Repeated one off treatment
+111,One-off treatment
+112,One-off treatment
+113,One-off treatment
+114,Repeated one off treatment
+117,One-off treatment
+125,Long term treatment
+126,One-off treatment
+130,One-off treatment
+131,Long term treatment
+134,One-off treatment
+135,One-off treatment
+136,Long term treatment
+141,Long term treatment
+144,Long term treatment
+145,Long term treatment
+146,One-off treatment
+147,One-off treatment
+149,Repeated one off treatment
+151,One-off treatment
+152,One-off treatment
+156,One-off treatment
+157,Repeated one off treatment
+159,Long term treatment
+161,One-off treatment
+162,One-off treatment
+164,Long term treatment
+165,Long term treatment
+167,Repeated one off treatment
+169,Repeated one off treatment
+170,One-off treatment
+177,One-off treatment
+179,Long term treatment
+182,One-off treatment
+183,Repeated one off treatment
+184,One-off treatment
+191,Repeated one off treatment
+192,Long term treatment
+193,Long term treatment
+194,One-off treatment
+196,One-off treatment
+198,One-off treatment
+199,Repeated one off treatment
+204,One-off treatment
+206,Repeated one off treatment
+207,Repeated one off treatment
+211,Repeated one off treatment
+212,Long term treatment
+216,One-off treatment
+220,Long term treatment
+221,One-off treatment
+222,One-off treatment
+226,One-off treatment
+228,Long term treatment
+231,Long term treatment
+232,One-off treatment
+233,One-off treatment
+239,Long term treatment
+241,One-off treatment
+242,Long term treatment
+253,One-off treatment
+255,One-off treatment
+257,One-off treatment
+269,One-off treatment
+270,One-off treatment
+273,One-off treatment
+277,One-off treatment
+286,Repeated one off treatment
+293,One-off treatment
+307,Long term treatment
+308,One-off treatment
+314,One-off treatment
+322,One-off treatment
+338,One-off treatment
+340,Long term treatment
+343,One-off treatment
+350,One-off treatment
+351,Repeated one off treatment
+352,Long term treatment
+353,Repeated one off treatment
+354,Repeated one off treatment
+356,Repeated one off treatment
+358,One-off treatment
+360,One-off treatment
+362,Repeated one off treatment
+366,Long term treatment
+369,One-off treatment
+371,One-off treatment
+375,Long term treatment
+377,One-off treatment
+381,One-off treatment
+384,Long term treatment
+385,Long term treatment
+407,One-off treatment
+409,Repeated one off treatment
+410,One-off treatment
+411,One-off treatment
+415,One-off treatment
+416,Repeated one off treatment
+418,One-off treatment
+425,One-off treatment
+426,One-off treatment
+430,One-off treatment
+431,One-off treatment
+435,One-off treatment
+436,Repeated one off treatment
+437,Long term treatment
+439,One-off treatment
+447,Repeated one off treatment
+448,One-off treatment
+451,Repeated one off treatment
+455,Long term treatment
+457,One-off treatment
+460,One-off treatment
+461,Repeated one off treatment
+464,One-off treatment
+467,One-off treatment
+470,Long term treatment
+476,Repeated one off treatment
+477,Long term treatment
+480,Long term treatment
+482,Repeated one off treatment
+485,One-off treatment
+487,One-off treatment
+489,Repeated one off treatment
+490,Repeated one off treatment
+492,One-off treatment
+494,One-off treatment
+495,One-off treatment
+496,Repeated one off treatment
+498,Repeated one off treatment
+504,One-off treatment
+506,One-off treatment
+507,One-off treatment
+509,One-off treatment
+512,Long term treatment
+514,Long term treatment
+516,One-off treatment
+517,One-off treatment
+519,One-off treatment
+525,Repeated one off treatment
+526,One-off treatment
+527,One-off treatment
+530,One-off treatment
+531,One-off treatment
+533,One-off treatment
+540,One-off treatment
+543,Long term treatment
+549,One-off treatment
+550,One-off treatment
+551,One-off treatment
+552,One-off treatment
+553,One-off treatment
+554,One-off treatment
+555,One-off treatment
+561,Repeated one off treatment
+562,Repeated one off treatment
+564,Repeated one off treatment
+565,One-off treatment
+566,One-off treatment
+570,Repeated one off treatment
+571,Repeated one off treatment
+572,One-off treatment
+573,One-off treatment
+578,One-off treatment
+579,One-off treatment
+581,Repeated one off treatment
+582,Repeated one off treatment
+585,One-off treatment
+587,One-off treatment
+595,Repeated one off treatment
+598,One-off treatment
+602,One-off treatment
+609,One-off treatment
+614,Long term treatment
+616,Long term treatment
+618,One-off treatment
+624,One-off treatment
+627,One-off treatment
+630,One-off treatment
+633,Repeated one off treatment
+635,Long term treatment
+637,One-off treatment
+638,One-off treatment
+641,One-off treatment
+642,One-off treatment
+644,One-off treatment
+646,Repeated one off treatment
+647,One-off treatment
+648,One-off treatment
+649,One-off treatment
+653,Long term treatment
+658,One-off treatment
+661,Repeated one off treatment
+662,One-off treatment
+663,One-off treatment
+664,Repeated one off treatment
+669,One-off treatment
+673,One-off treatment
+674,One-off treatment
+676,One-off treatment
+678,One-off treatment
+680,One-off treatment
+689,One-off treatment
+696,One-off treatment
+697,Long term treatment
+698,Long term treatment
+699,One-off treatment
+707,One-off treatment
+708,One-off treatment
+718,One-off treatment
+722,One-off treatment
+725,Long term treatment
+726,One-off treatment
+732,One-off treatment
+740,One-off treatment
+741,One-off treatment
+742,One-off treatment
+743,One-off treatment
+744,One-off treatment
+745,One-off treatment
+747,One-off treatment
+749,One-off treatment
+750,One-off treatment
+755,One-off treatment
+756,One-off treatment
+759,One-off treatment
+761,One-off treatment
+762,One-off treatment
+763,Repeated one off treatment
+765,One-off treatment
+767,Repeated one off treatment
+769,One-off treatment
+770,One-off treatment
+777,Repeated one off treatment
+778,Repeated one off treatment
+779,Repeated one off treatment
+780,One-off treatment
+782,One-off treatment
+785,One-off treatment
+787,One-off treatment
+790,One-off treatment
+791,One-off treatment
+795,One-off treatment
+797,Repeated one off treatment
+801,Repeated one off treatment
+803,One-off treatment
+807,One-off treatment
+808,One-off treatment
+809,Repeated one off treatment
+810,One-off treatment
+812,One-off treatment
+815,One-off treatment
+816,Repeated one off treatment
+821,Repeated one off treatment
+824,Repeated one off treatment
+825,One-off treatment
+826,One-off treatment
+829,One-off treatment
+831,One-off treatment
+832,One-off treatment
+833,One-off treatment
+835,One-off treatment
+836,One-off treatment
+837,One-off treatment
+845,One-off treatment
+850,One-off treatment
+854,Repeated one off treatment
+857,One-off treatment
+863,Repeated one off treatment
+870,One-off treatment
+873,Repeated one off treatment
+874,One-off treatment
+876,One-off treatment
+883,One-off treatment
+884,Repeated one off treatment
+885,Long term treatment
+886,One-off treatment
+891,One-off treatment
+892,One-off treatment
+893,One-off treatment
+899,One-off treatment
+900,Long term treatment
+902,One-off treatment
+903,One-off treatment
+909,One-off treatment
+910,One-off treatment
+911,Repeated one off treatment
+912,One-off treatment
+913,One-off treatment
+916,One-off treatment
+917,Repeated one off treatment
+920,One-off treatment
+923,One-off treatment
+928,One-off treatment
+929,One-off treatment
+931,One-off treatment
+932,One-off treatment
+935,One-off treatment
+936,One-off treatment
+938,One-off treatment
+941,One-off treatment
+944,Repeated one off treatment
+945,Repeated one off treatment
+946,One-off treatment
+947,Repeated one off treatment
+949,Repeated one off treatment
+956,One-off treatment
+958,One-off treatment
+960,Long term treatment
+961,Repeated one off treatment
+962,One-off treatment
+964,One-off treatment
+966,Repeated one off treatment
+970,One-off treatment
+972,One-off treatment
+975,Repeated one off treatment
+978,One-off treatment
+979,Repeated one off treatment
+980,One-off treatment
+985,One-off treatment
+986,One-off treatment
+990,Repeated one off treatment
+992,Repeated one off treatment
+993,One-off treatment
+995,One-off treatment
+996,Repeated one off treatment
+997,One-off treatment
+998,One-off treatment
+999,One-off treatment
+1006,One-off treatment
+1007,One-off treatment
+1012,Repeated one off treatment
+1015,One-off treatment
+1016,One-off treatment
+1017,One-off treatment
+1018,Repeated one off treatment
+1021,Long term treatment
+1023,Repeated one off treatment
+1025,One-off treatment
+1028,One-off treatment
+1029,One-off treatment
+1030,Repeated one off treatment
+1031,Repeated one off treatment
+1032,Repeated one off treatment
+1034,Long term treatment
+1039,Repeated one off treatment
+1040,Repeated one off treatment
+1044,Repeated one off treatment
+1045,Repeated one off treatment
+1046,One-off treatment
+1048,Repeated one off treatment
+1049,One-off treatment
+1050,One-off treatment
+1051,Repeated one off treatment
+1056,One-off treatment
+1057,Repeated one off treatment
+1061,One-off treatment
+1062,Repeated one off treatment
+1064,Repeated one off treatment
+1066,Long term treatment
+1069,One-off treatment
+1070,One-off treatment
+1072,Repeated one off treatment
+1074,One-off treatment
+1075,One-off treatment
+1077,Repeated one off treatment
+1078,One-off treatment
+1079,Repeated one off treatment
+1083,One-off treatment
+1086,Repeated one off treatment
+1087,One-off treatment
+1088,One-off treatment
+1089,One-off treatment
+1092,Repeated one off treatment
+1094,One-off treatment
+1097,Repeated one off treatment
+1098,Repeated one off treatment
+1099,One-off treatment
+1101,One-off treatment
+1102,Repeated one off treatment
+1104,One-off treatment
+1107,One-off treatment
+1108,One-off treatment
+1110,One-off treatment
+1111,One-off treatment
+1113,Repeated one off treatment
+1114,One-off treatment
+1115,Repeated one off treatment
+1116,One-off treatment
+1119,One-off treatment
+1120,Long term treatment
+1126,One-off treatment
+1130,One-off treatment
+1131,Repeated one off treatment
+1135,One-off treatment
+1138,One-off treatment
+1140,One-off treatment
+1141,One-off treatment
+1142,One-off treatment
+1143,One-off treatment
+1145,One-off treatment
+1146,One-off treatment
+1147,Repeated one off treatment
+1148,One-off treatment
+1152,One-off treatment
+1153,Repeated one off treatment
+1154,Repeated one off treatment
+1155,Repeated one off treatment
+1156,One-off treatment
+1158,One-off treatment
+1160,Repeated one off treatment
+1161,One-off treatment
+1162,One-off treatment
+1164,Repeated one off treatment
+1165,Repeated one off treatment
+1166,One-off treatment
+1168,Repeated one off treatment
+1171,Repeated one off treatment
+1172,Repeated one off treatment
+1173,One-off treatment
+1176,One-off treatment
+1178,One-off treatment
+1181,One-off treatment
+1182,Repeated one off treatment
+1183,Repeated one off treatment
+1184,Long term treatment
+1188,Repeated one off treatment
+1189,One-off treatment
+1190,One-off treatment
+1191,Repeated one off treatment
+1194,Long term treatment
+1196,One-off treatment
+1197,Repeated one off treatment
+1200,Repeated one off treatment
+1201,One-off treatment
+1203,Repeated one off treatment
+1205,One-off treatment
+1207,Repeated one off treatment
+1208,One-off treatment
+1209,One-off treatment
+1215,One-off treatment
+1218,One-off treatment
+1220,One-off treatment
+1226,One-off treatment
+1228,One-off treatment
+1229,One-off treatment
+1230,One-off treatment
+1233,Repeated one off treatment
+1236,Repeated one off treatment
+1237,One-off treatment
+1241,One-off treatment
+1243,Repeated one off treatment

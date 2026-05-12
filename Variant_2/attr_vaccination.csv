@@ -1,0 +1,636 @@
+ID,Vaccination
+1,Regular
+4,Regular
+5,Kitten/ Irregular
+6,Kitten/ Irregular
+7,Kitten/ Irregular
+8,Regular
+9,Regular
+10,Regular
+11,Regular
+12,Regular
+13,Kitten/ Irregular
+19,Regular
+20,Regular
+21,Regular
+22,Regular
+23,Regular
+24,Regular
+25,Regular
+26,Regular
+27,Regular
+28,Regular
+29,Kitten/ Irregular
+30,Regular
+31,Regular
+32,Regular
+33,Regular
+34,Regular
+35,Regular
+36,Regular
+39,Regular
+40,Regular
+41,Kitten/ Irregular
+42,Regular
+43,Regular
+45,Regular
+46,Kitten/ Irregular
+48,Regular
+49,Regular
+50,Kitten/ Irregular
+54,Kitten/ Irregular
+55,Regular
+56,Regular
+57,Kitten/ Irregular
+58,Regular
+59,Regular
+60,Regular
+61,Regular
+62,Regular
+63,Regular
+64,Regular
+66,Regular
+67,Regular
+69,Regular
+70,Regular
+71,Regular
+72,Regular
+73,Kitten/ Irregular
+74,Kitten/ Irregular
+76,Kitten/ Irregular
+77,Regular
+78,Regular
+79,Regular
+80,Regular
+82,Regular
+85,Kitten/ Irregular
+86,Regular
+87,Regular
+88,Regular
+89,Kitten/ Irregular
+90,Regular
+91,Regular
+93,Regular
+98,Regular
+99,Regular
+100,Regular
+102,Regular
+104,Regular
+105,Regular
+106,Regular
+107,Regular
+109,Kitten/ Irregular
+110,Kitten/ Irregular
+111,Regular
+112,Regular
+113,Regular
+114,Regular
+115,Kitten/ Irregular
+116,Regular
+118,Regular
+119,Kitten/ Irregular
+121,Regular
+124,Regular
+126,Regular
+128,Regular
+129,Regular
+131,Regular
+132,Regular
+134,Regular
+136,Regular
+137,Regular
+141,Regular
+142,Regular
+143,Regular
+144,Regular
+145,Regular
+147,Kitten/ Irregular
+148,Regular
+149,Regular
+150,Regular
+151,Regular
+152,Regular
+153,Kitten/ Irregular
+154,Regular
+155,Regular
+156,Regular
+157,Kitten/ Irregular
+158,Regular
+159,Regular
+160,Regular
+161,Regular
+162,Regular
+163,Regular
+164,Regular
+166,Regular
+168,Regular
+169,Regular
+170,Regular
+172,Regular
+173,Regular
+176,Kitten/ Irregular
+178,Regular
+180,Kitten/ Irregular
+181,Regular
+184,Regular
+185,Regular
+186,Regular
+187,Regular
+188,Regular
+189,Regular
+190,Regular
+191,Regular
+193,Regular
+197,Kitten/ Irregular
+200,Regular
+202,Regular
+207,Regular
+209,Kitten/ Irregular
+212,Regular
+215,Regular
+218,Regular
+219,Regular
+220,Regular
+221,Regular
+222,Regular
+223,Regular
+224,Kitten/ Irregular
+225,Regular
+227,Regular
+229,Regular
+231,Regular
+233,Regular
+234,Kitten/ Irregular
+235,Regular
+237,Regular
+238,Regular
+239,Regular
+242,Regular
+245,Kitten/ Irregular
+251,Kitten/ Irregular
+253,Regular
+262,Kitten/ Irregular
+269,Kitten/ Irregular
+276,Kitten/ Irregular
+277,Kitten/ Irregular
+294,Regular
+295,Regular
+297,Regular
+300,Kitten/ Irregular
+308,Kitten/ Irregular
+310,Kitten/ Irregular
+312,Regular
+319,Kitten/ Irregular
+321,Kitten/ Irregular
+323,Kitten/ Irregular
+331,Regular
+337,Kitten/ Irregular
+338,Regular
+339,Regular
+340,Regular
+341,Regular
+342,Regular
+343,Regular
+344,Regular
+348,Regular
+349,Kitten/ Irregular
+351,Regular
+356,Regular
+358,Regular
+362,Regular
+363,Regular
+364,Regular
+368,Regular
+369,Kitten/ Irregular
+371,Regular
+374,Regular
+379,Regular
+381,Regular
+390,Regular
+391,Kitten/ Irregular
+394,Kitten/ Irregular
+395,Regular
+396,Regular
+406,Kitten/ Irregular
+410,Regular
+416,Regular
+418,Regular
+422,Regular
+423,Regular
+432,Regular
+435,Regular
+437,Regular
+438,Regular
+446,Kitten/ Irregular
+449,Regular
+450,Regular
+469,Regular
+472,Regular
+477,Regular
+479,Regular
+480,Regular
+481,Regular
+482,Kitten/ Irregular
+484,Kitten/ Irregular
+485,Regular
+486,Kitten/ Irregular
+488,Regular
+490,Regular
+492,Regular
+495,Regular
+496,Regular
+498,Regular
+499,Regular
+504,Regular
+507,Regular
+508,Regular
+509,Regular
+513,Kitten/ Irregular
+514,Regular
+516,Regular
+519,Regular
+520,Regular
+521,Regular
+525,Regular
+526,Regular
+527,Regular
+530,Regular
+533,Regular
+536,Regular
+540,Regular
+544,Regular
+547,Kitten/ Irregular
+549,Regular
+550,Regular
+551,Regular
+553,Regular
+554,Regular
+555,Regular
+556,Kitten/ Irregular
+557,Kitten/ Irregular
+560,Regular
+561,Regular
+562,Regular
+565,Regular
+566,Regular
+569,Regular
+570,Kitten/ Irregular
+571,Kitten/ Irregular
+575,Regular
+577,Kitten/ Irregular
+578,Regular
+579,Kitten/ Irregular
+581,Regular
+582,Regular
+583,Regular
+587,Regular
+590,Kitten/ Irregular
+593,Kitten/ Irregular
+594,Regular
+602,Regular
+604,Regular
+606,Kitten/ Irregular
+607,Regular
+610,Regular
+611,Regular
+614,Regular
+618,Regular
+621,Kitten/ Irregular
+624,Regular
+625,Kitten/ Irregular
+626,Kitten/ Irregular
+629,Regular
+630,Regular
+635,Kitten/ Irregular
+636,Regular
+640,Regular
+641,Regular
+642,Regular
+644,Regular
+650,Kitten/ Irregular
+652,Regular
+655,Kitten/ Irregular
+656,Regular
+657,Regular
+661,Kitten/ Irregular
+662,Regular
+663,Regular
+664,Regular
+667,Regular
+670,Regular
+672,Kitten/ Irregular
+673,Regular
+674,Regular
+678,Regular
+680,Kitten/ Irregular
+682,Regular
+683,Regular
+684,Regular
+685,Kitten/ Irregular
+686,Kitten/ Irregular
+687,Regular
+688,Regular
+689,Regular
+690,Regular
+693,Regular
+695,Regular
+696,Regular
+697,Regular
+703,Regular
+704,Regular
+705,Regular
+706,Kitten/ Irregular
+707,Regular
+708,Regular
+709,Kitten/ Irregular
+710,Regular
+713,Regular
+716,Kitten/ Irregular
+719,Regular
+721,Regular
+723,Regular
+726,Kitten/ Irregular
+727,Regular
+728,Regular
+731,Regular
+732,Kitten/ Irregular
+733,Kitten/ Irregular
+735,Regular
+736,Regular
+737,Regular
+738,Regular
+739,Regular
+740,Regular
+741,Regular
+743,Regular
+744,Regular
+745,Kitten/ Irregular
+746,Regular
+747,Regular
+748,Regular
+750,Kitten/ Irregular
+752,Regular
+753,Regular
+756,Kitten/ Irregular
+759,Regular
+762,Regular
+763,Regular
+764,Regular
+766,Regular
+767,Regular
+769,Regular
+770,Kitten/ Irregular
+771,Regular
+772,Kitten/ Irregular
+774,Kitten/ Irregular
+778,Regular
+780,Regular
+781,Kitten/ Irregular
+782,Regular
+785,Regular
+787,Regular
+793,Regular
+795,Regular
+798,Regular
+799,Regular
+800,Regular
+801,Regular
+802,Regular
+803,Regular
+805,Kitten/ Irregular
+806,Regular
+807,Regular
+809,Regular
+810,Kitten/ Irregular
+811,Kitten/ Irregular
+812,Regular
+815,Regular
+816,Kitten/ Irregular
+820,Regular
+821,Regular
+822,Regular
+824,Regular
+826,Kitten/ Irregular
+830,Regular
+832,Regular
+833,Kitten/ Irregular
+834,Kitten/ Irregular
+835,Kitten/ Irregular
+837,Kitten/ Irregular
+840,Regular
+843,Regular
+844,Kitten/ Irregular
+845,Regular
+847,Kitten/ Irregular
+854,Regular
+855,Regular
+856,Regular
+857,Kitten/ Irregular
+858,Regular
+861,Kitten/ Irregular
+862,Regular
+867,Regular
+870,Kitten/ Irregular
+871,Regular
+873,Regular
+878,Regular
+879,Regular
+881,Regular
+884,Regular
+886,Regular
+894,Regular
+897,Regular
+898,Kitten/ Irregular
+900,Regular
+902,Regular
+904,Regular
+905,Kitten/ Irregular
+906,Regular
+907,Kitten/ Irregular
+911,Regular
+912,Regular
+913,Regular
+914,Regular
+915,Regular
+919,Kitten/ Irregular
+920,Regular
+921,Regular
+923,Regular
+924,Regular
+925,Regular
+926,Kitten/ Irregular
+928,Kitten/ Irregular
+929,Regular
+931,Kitten/ Irregular
+933,Regular
+934,Kitten/ Irregular
+936,Regular
+938,Regular
+943,Kitten/ Irregular
+944,Kitten/ Irregular
+945,Regular
+947,Regular
+948,Regular
+949,Regular
+957,Regular
+960,Regular
+961,Regular
+962,Regular
+963,Regular
+968,Kitten/ Irregular
+971,Regular
+972,Regular
+973,Regular
+975,Regular
+976,Regular
+977,Regular
+984,Regular
+988,Regular
+990,Regular
+994,Kitten/ Irregular
+995,Regular
+997,Kitten/ Irregular
+999,Kitten/ Irregular
+1001,Kitten/ Irregular
+1003,Kitten/ Irregular
+1004,Kitten/ Irregular
+1012,Regular
+1014,Regular
+1015,Regular
+1017,Regular
+1018,Regular
+1020,Regular
+1021,Regular
+1022,Kitten/ Irregular
+1023,Regular
+1024,Kitten/ Irregular
+1025,Regular
+1029,Regular
+1030,Regular
+1032,Regular
+1033,Regular
+1034,Kitten/ Irregular
+1036,Regular
+1037,Kitten/ Irregular
+1039,Regular
+1040,Regular
+1041,Kitten/ Irregular
+1042,Kitten/ Irregular
+1043,Regular
+1046,Regular
+1048,Regular
+1049,Regular
+1051,Regular
+1052,Regular
+1053,Kitten/ Irregular
+1055,Kitten/ Irregular
+1058,Kitten/ Irregular
+1059,Regular
+1060,Regular
+1061,Regular
+1062,Regular
+1063,Kitten/ Irregular
+1064,Kitten/ Irregular
+1065,Regular
+1066,Regular
+1067,Regular
+1068,Kitten/ Irregular
+1072,Regular
+1074,Kitten/ Irregular
+1075,Regular
+1076,Regular
+1077,Regular
+1078,Regular
+1079,Regular
+1080,Regular
+1082,Regular
+1083,Regular
+1088,Regular
+1091,Regular
+1092,Regular
+1095,Regular
+1098,Regular
+1100,Regular
+1103,Regular
+1106,Regular
+1107,Regular
+1109,Regular
+1110,Kitten/ Irregular
+1111,Regular
+1112,Regular
+1115,Regular
+1116,Regular
+1118,Regular
+1122,Regular
+1125,Regular
+1126,Kitten/ Irregular
+1129,Regular
+1131,Regular
+1133,Regular
+1134,Regular
+1136,Kitten/ Irregular
+1144,Kitten/ Irregular
+1146,Regular
+1149,Regular
+1150,Regular
+1151,Regular
+1152,Regular
+1153,Kitten/ Irregular
+1154,Regular
+1157,Kitten/ Irregular
+1159,Regular
+1160,Regular
+1161,Regular
+1162,Regular
+1163,Kitten/ Irregular
+1164,Regular
+1166,Kitten/ Irregular
+1168,Kitten/ Irregular
+1169,Regular
+1171,Regular
+1172,Kitten/ Irregular
+1173,Regular
+1175,Kitten/ Irregular
+1176,Kitten/ Irregular
+1178,Kitten/ Irregular
+1179,Regular
+1180,Kitten/ Irregular
+1184,Regular
+1185,Regular
+1188,Regular
+1189,Regular
+1191,Regular
+1193,Regular
+1199,Regular
+1200,Regular
+1201,Kitten/ Irregular
+1202,Kitten/ Irregular
+1203,Kitten/ Irregular
+1205,Kitten/ Irregular
+1206,Regular
+1208,Regular
+1210,Regular
+1211,Regular
+1214,Regular
+1215,Regular
+1216,Regular
+1218,Kitten/ Irregular
+1219,Regular
+1220,Regular
+1221,Regular
+1222,Regular
+1224,Regular
+1225,Regular
+1227,Regular
+1229,Regular
+1233,Kitten/ Irregular
+1235,Regular
+1237,Regular
+1239,Kitten/ Irregular
+1241,Regular
+1243,Kitten/ Irregular
+1244,Regular
+1245,Kitten/ Irregular
+1246,Regular
+1249,Regular
+1250,Regular
