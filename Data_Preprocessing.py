@@ -1,5 +1,6 @@
 import pandas as pd
 import numpy as np
+import re
 
 df = pd.read_csv('risk_factor_data.csv')
 
@@ -56,8 +57,21 @@ for col in bool_cols:
     if col in df.columns:
         df[col] = df[col].apply(to_boolean).astype('boolean')
 
+#Display data types to verify
+print(df[int_cols + bool_cols].dtypes)
+
+#Change attributes' name
+def clean_column_name(col):
+    c = col.strip()
+    c = c.lower()
+    c = c.replace('(', '').replace(')', '')
+    c = c.replace('/', '_').replace('.', '_').replace('-', '_')
+    c = re.sub(r'\s+', '_', c)
+    c = re.sub(r'_+', '_', c)
+    c = c.strip('_')
+    return c
+
+df.columns = [clean_column_name(col) for col in df.columns]
+
 # Save
 df.to_csv('cleaned_risk_factor_data.csv', index=False)
-
-# Display data types to verify
-print(df[int_cols + bool_cols].dtypes)

@@ -1,4 +1,4 @@
-ID,Case,Hyperthyroidism,Periodontal disease,Arthritis,Cystitis/FLUTD,Cardiomyopathy,Retinopathy,Cat bite abscess,Polycystic kidney disease,Pyelonephritis,hepatopathy,obesity,constipation,Diabetes Mellitus,Primary Aldosteronism,Urethral obstruction
+id,case,hyperthyroidism,periodontal_disease,arthritis,cystitis_flutd,cardiomyopathy,retinopathy,cat_bite_abscess,polycystic_kidney_disease,pyelonephritis,hepatopathy,obesity,constipation,diabetes_mellitus,primary_aldosteronism,urethral_obstruction
 1,Case,True,False,False,False,False,False,False,False,False,False,False,False,False,False,False
 2,Case,False,True,False,False,False,False,False,False,False,False,False,False,True,False,False
 3,Case,False,True,False,True,False,False,False,False,False,False,False,True,False,False,False
