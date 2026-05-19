@@ -6,9 +6,8 @@ ADD COLUMN IF NOT EXISTS risk_score INTEGER;
 EXPLAIN ANALYZE
 UPDATE "Variant_0".cleaned_risk_factor_data
 SET risk_score = (
-
     CASE WHEN age = '>9' THEN 1 ELSE 0 END +
-
+    CASE WHEN LOWER(breed) = 'purebreed' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(heart_murmur) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(gallop_rhythm) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(arrhythmia) = 'true' THEN 1 ELSE 0 END +
@@ -32,21 +31,23 @@ SET risk_score = (
     CASE WHEN LOWER(constipation) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(diabetes_mellitus) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(primary_aldosteronism) = 'true' THEN 1 ELSE 0 END +
-    CASE WHEN LOWER(urethral_obstruction) = 'true' THEN 1 ELSE 0 END
+    CASE WHEN LOWER(urethral_obstruction) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(felv_status) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(fiv_status) = 'true' THEN 1 ELSE 0 END
 );
 
 -- High risk + CKD
 EXPLAIN ANALYZE
 SELECT *
 FROM "Variant_0".cleaned_risk_factor_data
-WHERE risk_score >= 4
+WHERE risk_score >= 3
   AND "case" = 'Case';
 
 -- Low risk + CKD
 EXPLAIN ANALYZE
 SELECT *
 FROM "Variant_0".cleaned_risk_factor_data
-WHERE risk_score < 4
+WHERE risk_score < 3
   AND "case" = 'Case';
 
 
@@ -60,7 +61,7 @@ INSERT INTO "Variant_0".cleaned_risk_factor_data (
     risk_score -- 새 규칙이 적용된 점수 컬럼
 ) VALUES (
     1251,
-    'Persian',
+    'Purebreed',
     '>9',
     'Female',
     'Neutered',
