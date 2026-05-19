@@ -67,7 +67,7 @@ INSERT INTO "Variant_1".variant_1 (
     diabetes_mellitus, primary_aldosteronism, urethral_obstruction,
     risk_score
 ) VALUES (
-    1251,
+    COALESCE(MAX(id), 0) + 1,
     'Purebreed',
     '>9',
     'Female',

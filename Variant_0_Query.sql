@@ -57,10 +57,13 @@ INSERT INTO "Variant_0".cleaned_risk_factor_data (
     id, breed, age, sex, neuter, "case",
     date_of_diagnosis, reason_for_presentation,
     heart_murmur, gallop_rhythm, arrhythmia,
-    hyperthyroidism, periodontal_disease,
+    hyperthyroidism, periodontal_disease, arthritis, cystitis_flutd,
+    cardiomyopathy, retinopathy, cat_bite_abscess, polycystic_kidney_disease,
+    pyelonephritis, hepatopathy, obesity, constipation,
+    diabetes_mellitus, primary_aldosteronism, urethral_obstruction,
     risk_score
 ) VALUES (
-    1251,
+    COALESCE(MAX(id), 0) + 1,
     'Purebreed',
     '>9',
     'Female',
@@ -73,5 +76,18 @@ INSERT INTO "Variant_0".cleaned_risk_factor_data (
     'No records',
     'False',
     'True',
-    3
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+    'False',
+     3
 );
