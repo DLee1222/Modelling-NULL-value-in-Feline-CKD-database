@@ -11,7 +11,8 @@ risk_cols = [
     'hyperthyroidism', 'periodontal_disease', 'arthritis', 'cystitis_flutd',
     'cardiomyopathy', 'retinopathy', 'cat_bite_abscess', 'polycystic_kidney_disease',
     'pyelonephritis', 'hepatopathy', 'obesity', 'constipation', 'diabetes_mellitus',
-    'primary_aldosteronism', 'urethral_obstruction'
+    'primary_aldosteronism', 'urethral_obstruction',
+    'felv_status', 'fiv_status'
 ]
 
 
@@ -20,6 +21,9 @@ def calculate_risk_score(row):
     score = 0
 
     if row['age'] == '>9':
+        score += 1
+
+    if isinstance(row['breed'], str) and row['breed'].lower() == 'purebreed':
         score += 1
 
     for col in risk_cols:
