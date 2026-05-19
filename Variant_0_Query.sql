@@ -12,8 +12,8 @@ SET risk_score = (
     CASE WHEN LOWER(gallop_rhythm) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(arrhythmia) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(goitre) = 'true' THEN 1 ELSE 0 END +
-    CASE WHEN previous_exposure_to_nephrotoxic_drugs IS NOT NULL AND LOWER(previous_exposure_to_nephrotoxic_drugs) NOT IN ('none', 'no', 'false', 'unknown', 'no records', 'not tested') THEN 1 ELSE 0 END +
-    CASE WHEN nsaid_treatment IS NOT NULL AND LOWER(nsaid_treatment) NOT IN ('none', 'no', 'false', 'unknown', 'no records', 'not tested') THEN 1 ELSE 0 END +
+    CASE WHEN previous_exposure_to_nephrotoxic_drugs IS NOT NULL THEN 1 ELSE 0 END +
+    CASE WHEN nsaid_treatment IS NOT NULL THEN 1 ELSE 0 END +
     CASE WHEN LOWER(previous_exposure_to_lilies) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(previous_exposure_to_ethylene_glycol) = 'true' THEN 1 ELSE 0 END +
     CASE WHEN LOWER(previous_aki) = 'true' THEN 1 ELSE 0 END +
@@ -37,7 +37,7 @@ SET risk_score = (
 );
 
 -- High risk + CKD
-EXPLAIN ANALYZE
+--EXPLAIN ANALYZE
 SELECT *
 FROM "Variant_0".cleaned_risk_factor_data
 WHERE risk_score >= 3
@@ -58,7 +58,7 @@ INSERT INTO "Variant_0".cleaned_risk_factor_data (
     date_of_diagnosis, reason_for_presentation,
     heart_murmur, gallop_rhythm, arrhythmia,
     hyperthyroidism, periodontal_disease,
-    risk_score -- 새 규칙이 적용된 점수 컬럼
+    risk_score
 ) VALUES (
     1251,
     'Purebreed',
@@ -73,5 +73,5 @@ INSERT INTO "Variant_0".cleaned_risk_factor_data (
     'No records',
     'False',
     'True',
-    2
+    3
 );
