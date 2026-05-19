@@ -31,11 +31,14 @@ for col in all_cols:
 def is_false(val):
     return str(val).strip().upper() == 'FALSE'
 
+def is_control(val):
+    return str(val).strip().upper() == 'CONTROL'
 
 df_cleaned.loc[df_cleaned['heart_murmur'].apply(is_false), ['hm_first_recorded', 'grade_of_heart_murmur']] = 'no needed'
 df_cleaned.loc[df_cleaned['gallop_rhythm'].apply(is_false), 'date_first_detected'] = 'no needed'
 df_cleaned.loc[df_cleaned['previous_anaesthetic'].apply(is_false), 'date_of_last_anaesthetic'] = 'no needed'
 df_cleaned.loc[df_cleaned['arrhythmia'].apply(is_false), 'date_first_detected_1'] = 'no needed'
+df_cleaned.loc[df_cleaned['case'].apply(is_control), 'date_of_diagnosis'] = 'no needed'
 
 #Apply Tags
 for col in unknown_cols:
