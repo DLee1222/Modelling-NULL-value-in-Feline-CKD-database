@@ -1,0 +1,76 @@
+-- Add risk score column
+ALTER TABLE "Variant_0".cleaned_risk_factor_data
+ADD COLUMN IF NOT EXISTS risk_score INTEGER;
+
+-- Calculate risk score
+EXPLAIN ANALYZE
+UPDATE "Variant_0".cleaned_risk_factor_data
+SET risk_score = (
+
+    CASE WHEN age = '>9' THEN 1 ELSE 0 END +
+
+    CASE WHEN LOWER(heart_murmur) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(gallop_rhythm) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(arrhythmia) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(goitre) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN previous_exposure_to_nephrotoxic_drugs IS NOT NULL AND LOWER(previous_exposure_to_nephrotoxic_drugs) NOT IN ('none', 'no', 'false', 'unknown', 'no records', 'not tested') THEN 1 ELSE 0 END +
+    CASE WHEN nsaid_treatment IS NOT NULL AND LOWER(nsaid_treatment) NOT IN ('none', 'no', 'false', 'unknown', 'no records', 'not tested') THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(previous_exposure_to_lilies) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(previous_exposure_to_ethylene_glycol) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(previous_aki) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(hyperthyroidism) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(periodontal_disease) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(arthritis) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(cystitis_flutd) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(cardiomyopathy) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(retinopathy) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(cat_bite_abscess) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(polycystic_kidney_disease) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(pyelonephritis) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(hepatopathy) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(obesity) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(constipation) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(diabetes_mellitus) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(primary_aldosteronism) = 'true' THEN 1 ELSE 0 END +
+    CASE WHEN LOWER(urethral_obstruction) = 'true' THEN 1 ELSE 0 END
+);
+
+-- High risk + CKD
+EXPLAIN ANALYZE
+SELECT *
+FROM "Variant_0".cleaned_risk_factor_data
+WHERE risk_score >= 4
+  AND "case" = 'Case';
+
+-- Low risk + CKD
+EXPLAIN ANALYZE
+SELECT *
+FROM "Variant_0".cleaned_risk_factor_data
+WHERE risk_score < 4
+  AND "case" = 'Case';
+
+
+-- Insert new case
+EXPLAIN ANALYZE
+INSERT INTO "Variant_0".cleaned_risk_factor_data (
+    id, breed, age, sex, neuter, "case",
+    date_of_diagnosis, reason_for_presentation,
+    heart_murmur, gallop_rhythm, arrhythmia,
+    hyperthyroidism, periodontal_disease,
+    risk_score -- 새 규칙이 적용된 점수 컬럼
+) VALUES (
+    1251,
+    'Persian',
+    '>9',
+    'Female',
+    'Neutered',
+    'Case',
+    '2026-05-18',
+    'Clinical signs',
+    'Unknown',
+    'No records',
+    'No records',
+    'False',
+    'True',
+    2
+);
