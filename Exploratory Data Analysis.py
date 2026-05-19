@@ -3,7 +3,7 @@ import numpy as np
 
 df = pd.read_csv('cleaned_risk_factor_data.csv')
 
-#risk factor attributes
+#Define risk factors
 risk_cols = [
     'heart_murmur', 'gallop_rhythm', 'arrhythmia', 'goitre',
     'previous_exposure_to_nephrotoxic_drugs', 'nsaid_treatment',
@@ -15,9 +15,13 @@ risk_cols = [
 ]
 
 
-#Define risk score: number of positive risk factor attributes
+#Calculate risk score: no. of risk factor + age over 9
 def calculate_risk_score(row):
     score = 0
+
+    if row['age'] == '>9':
+        score += 1
+
     for col in risk_cols:
         val = row[col]
         if pd.isna(val):
@@ -27,44 +31,41 @@ def calculate_risk_score(row):
                 isinstance(val, str) and val.lower() in ['true', 'yes', 'positive']):
             score += 1
 
-        elif col in ['nsaid_treatment', 'previous_exposure_to_nephrotoxic_drugs'] and isinstance(val, str) and val not in ['None', 'No', 'False']:
+        elif col in ['nsaid_treatment', 'previous_exposure_to_nephrotoxic_drugs'] and isinstance(val,
+                                                                                                 str) and val not in [
+            'None', 'No', 'False', 'Unknown', 'No records', 'Not tested']:
             score += 1
     return score
 
+
 df['risk_score'] = df.apply(calculate_risk_score, axis=1)
 
-
-#Average number of risk factors
+#Average risk score
 overall_avg_risk = df['risk_score'].mean()
-
-#Average number of risk factors for CKD and non-CKD
 grouped_avg_risk = df.groupby('case')['risk_score'].mean()
 
 case_avg_risk = grouped_avg_risk.get('Case', 0)
 control_avg_risk = grouped_avg_risk.get('Control', 0)
 
-print("[Average number of risk factors]")
+print("[Average number of risk factors (Age Included)]")
 print(f"• Overall: {overall_avg_risk:.2f}")
 print(f"• CKD patients: {case_avg_risk:.2f}")
 print(f"• Control patients: {control_avg_risk:.2f}")
 print("===================================\n")
 
+#Define hish risk as risk score >= 4
+df['is_high_risk'] = df['risk_score'] >= 4
 
-
-#Define high risk as risk score more than 3 and age over 9
-df['is_high_risk'] = (df['age'] == '>9') & (df['risk_score'] >= 3)
-
-
-#High-risk patients with CKD
+# High-risk patients with CKD
 high_risk_ckd = df[df['is_high_risk'] & (df['case'] == 'Case')]
 
-#Low-risk patients without CKD
+# Low-risk patients without CKD
 low_risk_no_ckd = df[~df['is_high_risk'] & (df['case'] == 'Control')]
 
-#High-risk patients without CKD
+# High-risk patients without CKD
 high_risk_no_ckd = df[df['is_high_risk'] & (df['case'] == 'Control')]
 
-#Low-risk patients with CKD
+# Low-risk patients with CKD
 low_risk_ckd = df[~df['is_high_risk'] & (df['case'] == 'Case')]
 
 print("Number of cases per group")
