@@ -13,7 +13,7 @@ df_cleaned = pd.read_csv('cleaned_risk_factor_data.csv')
 df_cleaned.columns = [col.strip() for col in df_cleaned.columns]
 
 #Primary Key
-pk = 'ID'
+pk = 'id'
 
 null_counts = df_cleaned.isnull().sum()
 cols_with_nulls = null_counts[null_counts > 0].index.tolist()

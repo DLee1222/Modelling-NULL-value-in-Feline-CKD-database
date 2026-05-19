@@ -4,17 +4,21 @@ import numpy as np
 df_cleaned = pd.read_csv('cleaned_risk_factor_data.csv')
 
 unknown_cols = [
-    'Breed', 'Age ', 'Sex', 'Neuter', 'Vaccination',
-    'Previous exposure to nephrotoxic drugs', 'Previous anaesthetic',
-    'Previous exposure to lilies', 'Previous exposure to ethylene glycol', 'Previous AKI'
+    'breed', 'age', 'sex', 'neuter', 'vaccination',
+    'previous_exposure_to_nephrotoxic_drugs', 'previous_anaesthetic',
+    'previous_exposure_to_lilies', 'previous_exposure_to_ethylene_glycol', 'previous_aki'
 ]
-not_tested_cols = ['FeLV status', 'FIV status']
+
+not_tested_cols = [
+    'felv_status', 'fiv_status'
+]
+
 no_records_cols = [
-    'Reason for presentation', 'Heart Murmur', 'Gallop rhythm',
-    'Arrhythmia', 'Goitre', 'BCS at diagnosis (1-9)',
-    'Last recorded BCS (1-9)', 'HM first recorded', 'Grade of heart murmur',
-    'NSAID treatment', 'Date first detected', 'Date first detected.1',
-    'Date of last exposure to drug', 'Date of last anaesthetic'
+    'reason_for_presentation', 'heart_murmur', 'gallop_rhythm',
+    'arrhythmia', 'goitre', 'bcs_at_diagnosis_1_9',
+    'last_recorded_bcs_1_9', 'hm_first_recorded', 'grade_of_heart_murmur',
+    'nsaid_treatment', 'date_first_detected', 'date_first_detected_1',
+    'date_of_last_exposure_to_drug', 'date_of_last_anaesthetic'
 ]
 
 
@@ -28,13 +32,10 @@ def is_false(val):
     return str(val).strip().upper() == 'FALSE'
 
 
-df_cleaned.loc[df_cleaned['Heart Murmur'].apply(is_false), ['HM first recorded', 'Grade of heart murmur']] = 'no needed'
-
-df_cleaned.loc[df_cleaned['Gallop rhythm'].apply(is_false), 'Date first detected'] = 'no needed'
-
-df_cleaned.loc[df_cleaned['Previous anaesthetic'].apply(is_false), 'Date of last anaesthetic'] = 'no needed'
-
-df_cleaned.loc[df_cleaned['Arrhythmia'].apply(is_false), 'Date first detected.1'] = 'no needed'
+df_cleaned.loc[df_cleaned['heart_murmur'].apply(is_false), ['hm_first_recorded', 'grade_of_heart_murmur']] = 'no needed'
+df_cleaned.loc[df_cleaned['gallop_rhythm'].apply(is_false), 'date_first_detected'] = 'no needed'
+df_cleaned.loc[df_cleaned['previous_anaesthetic'].apply(is_false), 'date_of_last_anaesthetic'] = 'no needed'
+df_cleaned.loc[df_cleaned['arrhythmia'].apply(is_false), 'date_first_detected_1'] = 'no needed'
 
 #Apply Tags
 for col in unknown_cols:
