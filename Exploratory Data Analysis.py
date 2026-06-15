@@ -57,7 +57,7 @@ print(f"• CKD patients: {case_avg_risk:.2f}")
 print(f"• Control patients: {control_avg_risk:.2f}")
 print("===================================\n")
 
-#Define hish risk as risk score >= 4
+#Define hish risk as risk score >= 3
 df['is_high_risk'] = df['risk_score'] >= 3
 
 # High-risk patients with CKD
